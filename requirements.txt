@@ -1,0 +1,1 @@
+# No extra Python dependencies - this pack only uses ComfyUI core modules.

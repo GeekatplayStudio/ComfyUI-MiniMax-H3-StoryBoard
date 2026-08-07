@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-geekatplay-minmax-storyboard"
+description = "Storyboard-to-video for MiniMax H3: chain storyboard panels into one continuous video with native audio using first/last-frame conditioning. By Geekatplay Studio (Vladimir Chopine)."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/GeekatplayStudio/ComfyUI-MiniMax-H3-StoryBoard"
+
+[tool.comfy]
+PublisherId = "geekatplay"
+DisplayName = "Geekatplay MinMax Storyboard"
+Icon = ""

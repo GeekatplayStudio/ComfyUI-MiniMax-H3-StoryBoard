@@ -1,0 +1,541 @@
+{
+  "id": "b7c1a2d3-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+  "revision": 0,
+  "last_node_id": 10,
+  "last_link_id": 7,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoadImage",
+      "pos": [
+        -1400,
+        200
+      ],
+      "size": [
+        340,
+        400
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Panel 1 image",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "LoadImage",
+      "pos": [
+        -1400,
+        680
+      ],
+      "size": [
+        340,
+        400
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Panel 2 image",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "LoadImage",
+      "pos": [
+        -1400,
+        1160
+      ],
+      "size": [
+        340,
+        400
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Panel 3 image",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "GAPStoryboardPanel",
+      "pos": [
+        -1000,
+        200
+      ],
+      "size": [
+        400,
+        320
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "panel",
+          "type": "GAP_STORYBOARD_PANEL",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "title": "Storyboard Panel 1",
+      "properties": {
+        "Node name for S&R": "GAPStoryboardPanel"
+      },
+      "widgets_values": [
+        "SHOT 1: The scene opens exactly on this panel's image. The camera slowly pushes in as the subject comes alive; motion carries the composition toward the framing of panel 2.",
+        "Soft ambient room tone, a gentle rising musical swell.",
+        5.0
+      ]
+    },
+    {
+      "id": 5,
+      "type": "GAPStoryboardPanel",
+      "pos": [
+        -1000,
+        680
+      ],
+      "size": [
+        400,
+        320
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "panel",
+          "type": "GAP_STORYBOARD_PANEL",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "title": "Storyboard Panel 2",
+      "properties": {
+        "Node name for S&R": "GAPStoryboardPanel"
+      },
+      "widgets_values": [
+        "SHOT 2: Continuing from the previous framing, the camera glides sideways while the action evolves toward the composition of panel 3.",
+        "The music continues, a subtle whoosh accents the camera move.",
+        5.0
+      ]
+    },
+    {
+      "id": 6,
+      "type": "GAPStoryboardPanel",
+      "pos": [
+        -1000,
+        1160
+      ],
+      "size": [
+        400,
+        320
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "panel",
+          "type": "GAP_STORYBOARD_PANEL",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "title": "Storyboard Panel 3 (final shot)",
+      "properties": {
+        "Node name for S&R": "GAPStoryboardPanel"
+      },
+      "widgets_values": [
+        "FINAL SHOT: The last panel animates as a closing beauty shot; slow orbital camera move, the lighting flares gently and settles into a calm final frame.",
+        "The music resolves and fades to near-silence.",
+        5.0
+      ]
+    },
+    {
+      "id": 7,
+      "type": "GAPStoryboardManager",
+      "pos": [
+        -520,
+        560
+      ],
+      "size": [
+        460,
+        940
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "ref_video",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "ref_video_audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "ref_music",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "label": "ref_image_1",
+          "name": "ref_images.ref_image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "panel_1",
+          "name": "panels.panel_1",
+          "shape": 7,
+          "type": "GAP_STORYBOARD_PANEL",
+          "link": 4
+        },
+        {
+          "label": "panel_2",
+          "name": "panels.panel_2",
+          "shape": 7,
+          "type": "GAP_STORYBOARD_PANEL",
+          "link": 5
+        },
+        {
+          "label": "panel_3",
+          "name": "panels.panel_3",
+          "shape": 7,
+          "type": "GAP_STORYBOARD_PANEL",
+          "link": 6
+        },
+        {
+          "label": "panel_4",
+          "name": "panels.panel_4",
+          "shape": 7,
+          "type": "GAP_STORYBOARD_PANEL",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": [
+            7
+          ]
+        },
+        {
+          "name": "frames",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": null
+        },
+        {
+          "name": "segment_paths",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GAPStoryboardManager"
+      },
+      "widgets_values": [
+        "16:9 (Landscape)",
+        0.98,
+        32,
+        0,
+        "randomize",
+        "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax_h3_video_vae_fp16.safetensors",
+        "minimax_h3_audio_vae_fp32.safetensors",
+        20,
+        "res_multistep",
+        "simple",
+        "full movie",
+        "crop (keep aspect)",
+        "None",
+        1.0,
+        false,
+        12.0,
+        5.0,
+        true,
+        true,
+        "storyboard/MiniMaxH3",
+        true,
+        "match"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "SaveVideo",
+      "pos": [
+        0,
+        560
+      ],
+      "size": [
+        560,
+        400
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "video/Geekatplay_Storyboard",
+        "auto",
+        "auto"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "MarkdownNote",
+      "pos": [
+        -1900,
+        200
+      ],
+      "size": [
+        460,
+        660
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Note: How the Storyboard works",
+      "properties": {},
+      "widgets_values": [
+        "## Geekatplay Storyboard - MiniMax H3\n\nEach **Storyboard Panel** holds the start image of a shot, the animation prompt that carries it to the next panel, an optional audio line and the shot duration.\n\nThe **Storyboard Manager** renders the panels in order:\n\n- Panel 1 -> Panel 2: first/last-frame segment (the model animates between the two images)\n- Panel 2 -> Panel 3: next first/last-frame segment\n- Last panel: plain image-to-video closing shot\n\nEvery segment starts on the exact frame the previous one ended on, so the final video is seam-free. Audio is generated natively by MiniMax H3 from each panel's Audio line and concatenated in sync.\n\n**Connect a panel to the last free panel socket and a new socket appears automatically.**\n\n### Crash safety (long movies)\n\nWith **save_segments** on, every panel's segment is written to `output/storyboard/` the moment it finishes. If the run dies at panel 9 of 12, panels 1-8 are already safe on disk.\n\nJust queue the same workflow again: **resume** reloads those finished segments and renders only what is missing. Edit one panel's prompt and only that segment re-renders; everything else is reused.\n\n**low_memory** keeps assembled frames as 8-bit while rendering, about 4x less RAM on long movies.\n\n### Tips\n- Keep 6-8 concrete character/scene attributes repeated in every panel prompt, or identity drifts between segments.\n- Plan panels so each image is a plausible end of the previous shot.\n- One seed drives everything: segment i uses noise_seed + i.\n- Turbo LoRA: set lora_name to the Turbo LoRA, steps 6-10, enable sigma_shift (video 12, audio 4-6)."
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 10,
+      "type": "MarkdownNote",
+      "pos": [
+        -1900,
+        920
+      ],
+      "size": [
+        460,
+        640
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Note: Model downloads",
+      "properties": {},
+      "widgets_values": [
+        "## Model Links\n\n**diffusion_models**\n- [minimax_h3_fl2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors)\n\n**text_encoders**\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)\n\n**vae**\n- [minimax_h3_video_vae_fp16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)\n\n**loras (optional, 4-step Turbo)**\n- [minimax_h3_turbo_4step_ckpt500_pruned_comfyui.safetensors](https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI/resolve/main/minimax_h3_turbo_4step_ckpt500_pruned_comfyui.safetensors)\n\n```\nComfyUI/models/\n  diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors\n  text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n  vae/minimax_h3_video_vae_fp16.safetensors\n  vae/minimax_h3_audio_vae_fp32.safetensors\n  loras/minimax_h3_turbo_4step_ckpt500_pruned_comfyui.safetensors\n```"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      4,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      2,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ],
+    [
+      3,
+      3,
+      0,
+      6,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      4,
+      0,
+      7,
+      4,
+      "GAP_STORYBOARD_PANEL"
+    ],
+    [
+      5,
+      5,
+      0,
+      7,
+      5,
+      "GAP_STORYBOARD_PANEL"
+    ],
+    [
+      6,
+      6,
+      0,
+      7,
+      6,
+      "GAP_STORYBOARD_PANEL"
+    ],
+    [
+      7,
+      7,
+      0,
+      8,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Storyboard Panels",
+      "bounding": [
+        -1420,
+        120,
+        850,
+        1470
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Manager and Output",
+      "bounding": [
+        -540,
+        480,
+        1120,
+        720
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
