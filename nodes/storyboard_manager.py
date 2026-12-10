@@ -374,7 +374,7 @@ class GAPStoryboardManager(io.ComfyNode):
         return io.Schema(
             node_id="GAPStoryboardManager",
             display_name="Storyboard Manager - MiniMax H3 (Geekatplay)",
-            category="Geekatplay/Storyboard",
+            category="Geekatplay Studio - Vladimir Chopine/Storyboard",
             description=(
                 "Renders connected Storyboard Panels into one continuous MiniMax H3 "
                 "video with native audio. Every pair of consecutive panels becomes a "

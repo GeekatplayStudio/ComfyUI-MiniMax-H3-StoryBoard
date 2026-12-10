@@ -17,7 +17,7 @@ pair of panels into a MiniMax H3 first/last-frame segment.
 
 
 class GAPStoryboardPanel:
-    CATEGORY = "Geekatplay/Storyboard"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/Storyboard"
     RETURN_TYPES = ("GAP_STORYBOARD_PANEL",)
     RETURN_NAMES = ("panel",)
     FUNCTION = "build"
